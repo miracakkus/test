@@ -1,0 +1,18 @@
+.header{
+    background-color: blue;
+    max-height: 10rem;
+    display: flex;
+    justify-content: space-between;
+}
+
+.nav, .nav-item-1{
+    display: flex;
+}
+
+.nav-icon-1{
+    max-width: 2rem;
+}
+
+.nav-item-1{
+    align-items: center;
+}
